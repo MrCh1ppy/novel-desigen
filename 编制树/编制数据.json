@@ -3439,10 +3439,10 @@
         {
           "title": "侦察、打击和有限机降",
           "root": {"name": "空中骑兵团", "children": [
-            {"name": "侦察直升机连", "quantity": 1, "detail": "ZZ-79麻雀；架数未定"},
-            {"name": "武装直升机连", "quantity": 3, "detail": "鱼鹰；架数未定"},
+            {"name": "侦察直升机连", "quantity": 1, "detail": "OH-79麻雀；架数未定"},
+            {"name": "武装直升机连", "quantity": 3, "detail": "AH-70鱼鹰；架数未定"},
             {"name": "机降连", "quantity": 1},
-            {"name": "运输直升机排", "quantity": 1, "detail": "YZ-70白鹭；架数未定"},
+            {"name": "运输直升机排", "quantity": 1, "detail": "早期UH-70白鹭，后逐步换装UH-94鹈鹕；架数未定"},
             {"name": "团部及保障细编未定", "relation": "unknown"}
           ]}
         }
